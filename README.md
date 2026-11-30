@@ -46,6 +46,10 @@ Latest tracks made publicly available for the following genomes:
 
 For convenience, the non-human primate genome browsers are available for its primary assembly versions as well in addition to the diploid version.
 
+## Fix browser view
+Reset browser sessions and re-connect in case the browser shows duplicated tracks or shows unexpected behaviors.
+<img width="2809" height="2204" alt="ucsc_browser_fix_session" src="https://github.com/user-attachments/assets/c9cbbe03-ad95-46c5-894b-0280730f8866" />
+
 ## Additional browser links
 - Genome Archive [GenArk](https://hgdownload.soe.ucsc.edu/hubs/): Automatically built by UCSC Genome Browser for each NCBI genomes
 - Legacy T2T-CHM13 browsers: [v1.0](http://genome.ucsc.edu/cgi-bin/hgTracks?genome=t2t-chm13-v1.0&hubUrl=http://t2t.gi.ucsc.edu/chm13/hub/hub.txt) | [v1.1](http://genome.ucsc.edu/cgi-bin/hgTracks?genome=t2t-chm13-v1.1&hubUrl=http://t2t.gi.ucsc.edu/chm13/hub/hub.txt)
