@@ -1,0 +1,73 @@
+##
+# Comparative alignment chains to other genomes
+
+#track HG002v1.2.nonsyntenic
+#group compGeno
+#visibility dense
+#compositeTrack on
+#superTrack on show
+#type bigBed 3
+#shortLabel Non-syntenic with other refs
+#longLabel Non-syntenic with respect to other references
+#html ../HG002v1.2/html/hg002v1.2_to_ref_chains.description.html
+#priority 67
+#
+	#track HG002v1.2.nonsyntenicCHM13
+	#parent HG002v1.2.nonsyntenic
+	#shortLabel Non-syntenic with CHM13v2.0
+	#longLabel Non-syntenic with respect to T2T-CHM13v2.0
+	#visibility dense
+	#group compGeno
+	#type bigBed 3
+	#bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/annotation/browserchains/hg002v1.2.nonsyntenic_vs_chm13v2.0.bb
+	#priority 67.1
+#
+	#track HG002v1.2.nonsyntenicHg38
+	#parent HG002v1.2.nonsyntenic
+	#shortLabel Non-syntenic with GRCh38
+	#longLabel Non-syntenic with respect to GRCh38
+	#visibility hide
+	#group compGeno
+	#type bigBed 3
+        #bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/annotation/browserchains/hg002v1.2.nonsyntenic_vs_GRCh38.bb
+        #priority 67.2
+#
+track HG002v1.2.synteny
+superTrack on show
+visibility dense
+shortLabel Synteny with other refs
+longLabel Synteny with other references
+group compGeno
+type bigChain
+mouseOverField name
+html ../HG002v1.2/html/hg002v1.2_to_ref_chains.description.html
+priority 68
+
+	track HG002v1.2.chm13v2
+	parent HG002v1.2.synteny
+	shortLabel T2T-CHM13v2.0
+	longLabel Synteny with T2T-CHM13v2.0
+	visibility dense
+	mouseOverField name
+	view filledchain
+	group compGeno
+	priority 68.1
+	type bigChain T2T-CHM13v2.0
+	bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/annotation/browserchains/v1.2_to_chm13v2.0.bigChain.bb
+	linkDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/annotation/browserchains/v1.2_to_chm13v2.0.bigChain.link.bb
+	otherDb T2T-CHM13v2.0
+	otherTwoBitUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/CHM13/chm13v2.0.2bit
+
+	track HG002v1.2.synHg38
+	parent HG002v1.2.synteny
+	shortLabel GRCh38
+	longLabel Synteny with GRCh38
+	visibility hide
+	mouseOverField name
+	view filledchain
+	group compGeno
+	priority 68.2
+	type bigChain hg38
+	bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/annotation/browserchains/v1.2_to_GRCh38.bigChain.bb
+	linkDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/annotation/browserchains/v1.2_to_GRCh38.bigChain.link.bb
+	otherDb hg38

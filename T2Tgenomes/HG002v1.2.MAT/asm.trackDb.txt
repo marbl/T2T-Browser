@@ -166,36 +166,36 @@
     #bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/qc/nucfreq/hg002v1.1_hifi_revio_pbmay24.pri.first.bw
     #type bigWig
     #color 0,0,0
-#
-#track HG002v1.1.MAT-ontul-nucfreq
-#longLabel HG002v1.1-ONT-UL-nucfreq
-#shortLabel HG002v1.1-ONT-UL-nucfreq
-#container multiWig
-#aggregate transparentOverlay
-#graphTypeDefault points
-#yLineOnOff on
-#yLineMark 0
-#group asm
-#showSubtrackColorOnUi on
-#type bigWig 0 1000
-#autoScale on
-#alwaysZero on
-#visibility hide
-#maxHeightPixels 100:50:8
-#priority 18.2
-#html https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/HG002/v1.1/html/nucfreqdescription.html
-    #
-    #track HG002v1.1.MAT-count-second
-    #parent HG002v1.1.MAT-ontul-nucfreq
-    #bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/qc/nucfreq/hg002v1.1_ont_epi2me_q28.pri.second.bw
-    #type bigWig
-    #color 255,0,0
-    #
-    #track HG002v1.1.MAT-count-highest
-    #parent HG002v1.1.MAT-ontul-nucfreq
-    #bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/qc/nucfreq/hg002v1.1_ont_epi2me_q28.pri.first.bw
-    #type bigWig
-    #color 0,0,0
+
+track HG002v1.2.MAT-ontul-nucfreq
+longLabel HG002v1.2-ONT-UL-nucfreq
+shortLabel HG002v1.2-ONT-UL-nucfreq
+container multiWig
+aggregate transparentOverlay
+graphTypeDefault points
+yLineOnOff on
+yLineMark 0
+group asm
+showSubtrackColorOnUi on
+type bigWig 0 1000
+autoScale on
+alwaysZero on
+visibility hide
+maxHeightPixels 100:50:8
+priority 18.2
+html https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/HG002/v1.2/html/nucfreqdescription.html
+ 
+    track HG002v1.2.MAT-count-second
+    parent HG002v1.2.MAT-ontul-nucfreq
+    bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/qc/nucfreq/hg002v1.2_ont_epi2me_q28.pri.second.bw
+    type bigWig
+    color 255,0,0
+
+    track HG002v1.2.MAT-count-highest
+    parent HG002v1.2.MAT-ontul-nucfreq
+    bigDataUrl https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/HG002/assemblies/qc/nucfreq/hg002v1.2_ont_epi2me_q28.pri.first.bw
+    type bigWig
+    color 0,0,0
 
 
 track HG002v1.2.MAT.MononucRuns
