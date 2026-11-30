@@ -24,7 +24,7 @@ scientificName Gorilla gorilla
 groups groups.txt
 htmlPath mGorGor1_v2.0_pri/description.html
 
-genome mGorGor1_v2.0
+genome dip_mGorGor1_v2.0
 twoBitPath https://genomeark.s3.amazonaws.com/species/Gorilla_gorilla/mGorGor1/assembly_curated/mGorGor1_v2.0.2bit
 chromSizes mGorGor1_v2.0/mGorGor1_v2.0.sizes
 chromAlias mGorGor1_v2.0/mGorGor1_v2.0.alias
@@ -50,7 +50,7 @@ scientificName Pan paniscus
 groups groups.txt
 htmlPath mPanPan1_v2.0_pri/description.html
 
-genome mPanPan1_v2.0
+genome dip_mPanPan1_v2.0
 twoBitPath https://genomeark.s3.amazonaws.com/species/Pan_paniscus/mPanPan1/assembly_curated/mPanPan1_v2.0.2bit
 chromSizes mPanPan1_v2.0/mPanPan1_v2.0.sizes
 chromAlias mPanPan1_v2.0/mPanPan1_v2.0.alias
@@ -76,7 +76,7 @@ scientificName Pan troglodytes
 groups groups.txt
 htmlPath mPanTro3_v2.0_pri/description.html
 
-genome mPanTro3_v2.0
+genome dip_mPanTro3_v2.0
 twoBitPath https://genomeark.s3.amazonaws.com/species/Pan_troglodytes/mPanTro3/assembly_curated/mPanTro3_v2.0.2bit
 chromSizes mPanTro3_v2.0/mPanTro3_v2.0.sizes
 chromAlias mPanTro3_v2.0/mPanTro3_v2.0.alias
@@ -102,7 +102,7 @@ scientificName Pongo abelii
 groups groups.txt
 htmlPath mPonAbe1_v2.0_pri/description.html
 
-genome mPonAbe1_v2.0
+genome dip_mPonAbe1_v2.0
 twoBitPath https://genomeark.s3.amazonaws.com/species/Pongo_abelii/mPonAbe1/assembly_curated/mPonAbe1_v2.0.2bit
 chromSizes mPonAbe1_v2.0/mPonAbe1_v2.0.sizes
 chromAlias mPonAbe1_v2.0/mPonAbe1_v2.0.alias
@@ -128,7 +128,7 @@ scientificName Pongo pygmaeus
 groups groups.txt
 htmlPath mPonPyg2_v2.0_pri/description.html
 
-genome mPonPyg2_v2.0
+genome dip_mPonPyg2_v2.0
 twoBitPath https://genomeark.s3.amazonaws.com/species/Pongo_pygmaeus/mPonPyg2/assembly_curated/mPonPyg2_v2.0.2bit
 chromSizes mPonPyg2_v2.0/mPonPyg2_v2.0.sizes
 chromAlias mPonPyg2_v2.0/mPonPyg2_v2.0.alias
@@ -154,7 +154,7 @@ scientificName Symphalangus syndactylus
 groups groups.txt
 htmlPath mSymSyn1_v2.0_pri/description.html
 
-genome mSymSyn1_v2.0
+genome dip_mSymSyn1_v2.0
 twoBitPath https://genomeark.s3.amazonaws.com/species/Symphalangus_syndactylus/mSymSyn1/assembly_curated/mSymSyn1_v2.0.2bit
 chromSizes mSymSyn1_v2.0/mSymSyn1_v2.0.sizes
 chromAlias mSymSyn1_v2.0/mSymSyn1_v2.0.alias
@@ -167,7 +167,7 @@ scientificName Symphalangus syndactylus
 groups groups.txt
 htmlPath mSymSyn1_v2.0/description.html
 
-genome mSymSyn1_v2.1
+genome dip_mSymSyn1_v2.1
 twoBitPath https://genomeark.s3.amazonaws.com/species/Symphalangus_syndactylus/mSymSyn1/assembly_curated/mSymSyn1_v2.1.2bit
 chromSizes mSymSyn1_v2.1/mSymSyn1_v2.1.sizes
 chromAlias mSymSyn1_v2.1/mSymSyn1_v2.1.alias
@@ -206,6 +206,19 @@ orderKey 4
 scientificName Homo sapiens
 htmlPath HG002v1.1/html/HG002v1.1.description.html
 
+#genome TMP.MAT
+#taxId 9606
+#trackDb TMP.MAT/trackDb.txt
+#groups groups.txt
+#description Testing HG002 Q100 v1.1 (Human, MAT)
+#twoBitPath https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/HG002/v1.1/2bit/hg002v1.1.mat.2bit
+#chromSizes https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/HG002/v1.1/2bit/hg002v1.1.mat.chrom.sizes
+#organism Human
+#defaultPos chr1_MATERNAL:83929864-84203105
+#orderKey 4
+#scientificName Homo sapiens
+#htmlPath TMP/html/HG002v1.1.description.html
+
 #genome HG002v1.2.PAT
 #taxId 9606
 #trackDb HG002v1.2.PAT/trackDb.txt
@@ -232,16 +245,17 @@ htmlPath HG002v1.1/html/HG002v1.1.description.html
 #scientificName Homo sapiens
 #htmlPath HG002v1.2/html/HG002v1.2.description.html
 
-genome KOLF2.1Jv1.1
+genome dip_KOLF2.1Jv1.1
 taxId 9606
 trackDb KOLF2.1Jv1.1/trackDb.txt
 groups KOLF2.1Jv1.1/groups.txt
-description human (KOLF2.1Jv1.1 without chrY 2025)
+description KOLF2.1Jv1.1 2025 (Human, without chrY)
 twoBitPath https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/KOLF/bbi/KOLF2.1Jv1.1.noY.2bit
 chromSizes https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/KOLF/bbi/KOLF2.1Jv1.1.noY.chrom.sizes.txt
 chromAlias https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/browser/KOLF/bbi/chromAlias.txt
 chromAuthority ucsc
-organism KOLF Jun. 2025
+organism Human
 defaultPos chr1_1:1-1000000
+orderKey 5
 scientificName Homo sapiens
 htmlPath KOLF2.1Jv1.1/KOLF2.1Jv1.1_dip_noY.description.html
